@@ -1,5 +1,4 @@
-# Automatic Dialect & Semantic Detection  
-xNitroNLP Hackathon Project  
+# Automatic Dialect & Semantic Detection
 
 This project was developed during the **NitroNLP Hackathon** for the *“Mickey & Donald” challenge*. The goal was to classify shuffled Romanian/Moldovan text messages along two dimensions:  
 
